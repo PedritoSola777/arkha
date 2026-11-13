@@ -12,7 +12,95 @@
 <link href="Arkha-logo2.png" rel="shortcut icon" type="image/x-icon"/>
 
 
-<link href="styles.css" rel="stylesheet"/></head>
+<link href="styles.css" rel="stylesheet"/>
+  <!-- Navbar móvil de Index adaptada a Privacidad (solo afecta al encabezado). -->
+  <style id="navbar-index-privacidad">
+    @media (max-width: 1040px) {
+      body.page-privacidad header .nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 22px;
+        gap: 18px;
+      }
+      body.page-privacidad header .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        overflow: visible;
+      }
+      /* El CSS original de Privacidad impone tamaños reducidos con !important. */
+      body.page-privacidad header .brand img.brand-mark-img {
+        width: 70px !important;
+        height: 60px !important;
+        object-fit: contain;
+        flex: none;
+      }
+      body.page-privacidad header .brand-name {
+        font-size: 17px;
+        letter-spacing: 0.03em;
+        line-height: 1.05;
+        white-space: nowrap;
+        overflow: visible;
+        text-overflow: clip;
+      }
+      body.page-privacidad header .brand-name small {
+        display: block;
+        font-size: 10px;
+        letter-spacing: 0.18em;
+        white-space: nowrap;
+      }
+    }
+
+    @media (max-width: 820px) {
+      body.page-privacidad header .nav { padding: 16px 20px; }
+      body.page-privacidad header .brand-name { font-size: 15px; }
+      body.page-privacidad header .brand-name small {
+        font-size: 9px;
+        letter-spacing: 0.14em;
+      }
+    }
+
+    @media (max-width: 768px) {
+      body.page-privacidad header .brand img.brand-mark-img {
+        width: 105px !important;
+        height: 60px !important;
+      }
+    }
+
+    @media (max-width: 640px) {
+      body.page-privacidad header .nav { display: flex; justify-content: space-between; }
+      body.page-privacidad header .brand {
+        gap: 12px;
+        max-width: calc(100% - 46px);
+        overflow: visible;
+      }
+      body.page-privacidad header .brand-name small { display: block; }
+      body.page-privacidad header .btn-wa { display: none; }
+      body.page-privacidad header .burger {
+        display: flex;
+        flex: 0 0 auto;
+        margin-left: auto;
+      }
+    }
+
+    @media (max-width: 480px) {
+      body.page-privacidad header .nav {
+        padding: 14px 16px;
+        gap: 10px;
+      }
+      body.page-privacidad header .brand img.brand-mark-img {
+        width: 105px !important;
+        height: 48px !important;
+      }
+      body.page-privacidad header .brand-name {
+        font-size: 13.5px;
+        letter-spacing: 0.03em;
+        white-space: nowrap;
+      }
+    }
+  </style>
+</head>
 <body class="page-privacidad">
 <div class="grid-bg"></div>
 <div class="crop tl"></div>
